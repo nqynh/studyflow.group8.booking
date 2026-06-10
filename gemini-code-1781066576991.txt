@@ -1,0 +1,10 @@
+Thư mục gốc của bạn (Đặt tên là: studyspace-app)
+├── package.json
+└── src/
+    └── app/
+        ├── globals.css
+        ├── layout.tsx
+        ├── page.tsx
+        └── spaces/
+            └── [id]/
+                └── page.tsx
